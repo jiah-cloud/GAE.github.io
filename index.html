@@ -14,8 +14,25 @@
       content="A compact geometry latent for camera-controllable, jointly decodable RGB and 3D generation."
     />
     <meta property="og:image" content="assets/t2i/images/geisha_rgb.png" />
-    <title>GAE · Geometry-Native World Generation</title>
+    <title>GAE · ICLR 2027 · Geometry-Native World Generation</title>
     <link rel="stylesheet" href="styles.css?v=20260922film" />
+    <style>
+      .hero .acceptance {
+        display: inline-flex;
+        align-items: center;
+        gap: .6em;
+        margin: 0 0 24px;
+        padding: .5em .85em;
+        border-radius: .55em;
+        background: linear-gradient(110deg, #d2bdff, #a6e8ee);
+        color: #14112c;
+        font-size: clamp(16px, 1.55vw, 23px);
+        font-weight: 600;
+        line-height: 1.2;
+      }
+      .acceptance strong { font-size: 1.2em; font-weight: 850; }
+      #overview-video { scroll-margin-top: 90px; }
+    </style>
   </head>
   <body data-theme="dark">
     <div class="grain" aria-hidden="true"></div>
@@ -55,7 +72,7 @@
     <main>
       <section class="hero hero-orbit-layout section-shell">
         <div class="hero-copy reveal">
-          <p class="eyebrow"><span></span> Accepted at ICLR 2027</p>
+          <p class="acceptance">Accepted at <strong>ICLR 2027</strong></p>
           <h1>
             <span>GAE</span>
             <em>Geometry-Native Autoencoder</em>
@@ -173,6 +190,7 @@
             poster="assets/overview/GAE-teaser-poster.jpg" width="1920" height="1080"
             aria-label="GAE project overview video, 1 minute 32 seconds">
             <source src="assets/overview/GAE-teaser-final-1080p.mp4" type="video/mp4" />
+            <source src="assets/overview/GAE-teaser.webm" type="video/webm" />
             <a href="assets/overview/GAE-teaser-final-1080p.mp4">Watch the GAE project video</a>
           </video>
           <figcaption><span>Project video</span><span>1:32 · 1080p</span></figcaption>
